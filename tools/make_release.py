@@ -30,7 +30,7 @@ NAMES = {"windows": "TextToVoicevox_Windows.zip", "mac": "TextToVoicevox_Mac.zip
 
 # どちらにも入れないもの
 # docs/manual/ は説明書の元原稿と画像（配る 説明書.html に埋め込み済み）
-_SKIP_DIRS = ("tests/", "tools/", ".github/", ".claude/", "launcher/", "docs/manual/")
+_SKIP_DIRS = ("tests/", "tools/", ".github/", ".claude/", "launcher/", "docs/manual/", "docs/privacy/")
 _SKIP_FILES = {".gitattributes", ".gitignore", "install.ps1", "install.sh"}
 
 
