@@ -116,6 +116,12 @@ If it won't start, run **`デバッグ起動.pyw`** (in the `app` folder; macOS:
 
 ---
 
+## Microsoft Store (Windows 10/11)
+
+**[Get 落葉 (Ochiba) from the Microsoft Store](https://apps.microsoft.com/detail/9NTZTHDJQ9CM)**
+
+This is the Store edition of TextToVoicevox. It is signed by Microsoft and updated through the Store. VOICEVOX is a separate install. It is installed separately from the zip and one-line versions, so settings and bookmarks are not carried over.
+
 ## Windows: one-line install (recommended — no SmartScreen warning)
 
 Open **Terminal** (right-click the Start button) or Windows PowerShell, paste this line and press Enter:
